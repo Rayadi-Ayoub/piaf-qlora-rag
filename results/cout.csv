@@ -1,0 +1,2 @@
+modèle,quantification,paramètres LoRA entraînables (M),durée entraînement (min),pic mémoire GPU (Go),taille adaptateur (Mo)
+Qwen/Qwen2.5-1.5B-Instruct,4 bits NF4,18.46,18.4,4.32,85.3

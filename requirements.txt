@@ -1,0 +1,9 @@
+torch
+transformers
+peft
+accelerate
+sentence-transformers
+numpy
+pandas
+fastapi
+uvicorn

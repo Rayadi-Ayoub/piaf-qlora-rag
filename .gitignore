@@ -1,0 +1,25 @@
+# --- Environnement Python (1,3 Go, se recrée avec requirements.txt) ---
+.venv/
+__pycache__/
+*.pyc
+
+# --- Fichiers générés (se recréent avec : python build_export.py) ---
+export/
+
+# --- Sorties Kaggle inutiles ou trop lourdes ---
+# checkpoint intermédiaire + optimizer.pt (142 Mo, au-dessus de la limite GitHub)
+results/qlora_ckpt/
+# fichiers internes de Kaggle
+results/.virtual_documents/
+# copies des graphiques déjà présents dans results/
+results/__results___files/
+
+# --- Anciennes copies et fichiers temporaires ---
+# remplacé par build_export.py
+cellule_export_kaggle.py
+# fichiers de verrouillage de PowerPoint / Word
+~$*
+.DS_Store
+
+# --- Secrets ---
+.env
